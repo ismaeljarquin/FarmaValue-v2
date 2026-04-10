@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{C24C955D-EEF9-4DC9-8586-400CA4F16CA6}</ProjectGuid>
+    <ProjectGuid>{256FF879-37E2-88DA-81B8-9F7B56BF355D}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>Proyecto_FarmaValue</RootNamespace>
     <AssemblyName>Proyecto FarmaValue</AssemblyName>
@@ -46,14 +46,65 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Cliente-nuevo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cliente-nuevo.Designer.cs">
+      <DependentUpon>Cliente-nuevo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Editar-cliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Editar-cliente.Designer.cs">
+      <DependentUpon>Editar-cliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Editar-proveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Editar-proveedor.Designer.cs">
+      <DependentUpon>Editar-proveedor.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="Gestión-de-clientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gestión-de-clientes.Designer.cs">
+      <DependentUpon>Gestión-de-clientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gestión-de-proveedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gestión-de-proveedores.Designer.cs">
+      <DependentUpon>Gestión-de-proveedores.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Proveedor-nuevo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Proveedor-nuevo.Designer.cs">
+      <DependentUpon>Proveedor-nuevo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Cliente-nuevo.resx">
+      <DependentUpon>Cliente-nuevo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Editar-cliente.resx">
+      <DependentUpon>Editar-cliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Editar-proveedor.resx">
+      <DependentUpon>Editar-proveedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gestión-de-clientes.resx">
+      <DependentUpon>Gestión-de-clientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gestión-de-proveedores.resx">
+      <DependentUpon>Gestión-de-proveedores.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -63,6 +114,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Proveedor-nuevo.resx">
+      <DependentUpon>Proveedor-nuevo.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
