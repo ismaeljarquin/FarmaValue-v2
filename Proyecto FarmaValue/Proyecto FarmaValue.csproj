@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{C24C955D-EEF9-4DC9-8586-400CA4F16CA6}</ProjectGuid>
+    <ProjectGuid>{256FF879-37E2-88DA-81B8-9F7B56BF355D}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>Proyecto_FarmaValue</RootNamespace>
     <AssemblyName>Proyecto FarmaValue</AssemblyName>
